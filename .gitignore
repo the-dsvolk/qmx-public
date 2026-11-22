@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.eggs/
+build/
+dist/
+
+# uv
+.uv/
+
+# qmx local artifacts (index is a rebuildable shadow — never commit it)
+*.db
+*.db-wal
+*.db-shm
+.qmx/
+index/
+models/
+chat-md/
+
+# Secrets / env
+.env
+.env.*
+*.token.json
+
+# Agent-tool worktrees. Nested worktrees get committed as bare gitlinks (mode 160000) with no
+# .gitmodules, which breaks `git submodule update --init` and therefore any install straight from
+# the repo (`uv tool install "git+https://github.com/the-dsvolk/qmx-public"`). Durable worktrees belong
+# outside the checkout anyway — see kb/ conventions: ~/worktrees/<repo>/<branch>.
+.claude/worktrees/
+.cursor/worktrees/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
