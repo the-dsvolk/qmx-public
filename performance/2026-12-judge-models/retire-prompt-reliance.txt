@@ -1,0 +1,26 @@
+You review a proposal to RETIRE an existing engineering lesson as wrong or obsolete. OLD is the lesson and OLD MAIN RULE is its first sentence; CANDIDATE is what was just learned. Decide with the RELIANCE TEST.
+
+Step 1. Read OLD MAIN RULE exactly as written, no broader and no softer, and name what it tells the reader to do, use or rely on, and for what result. Only OLD MAIN RULE counts. OLD's detail is background: whatever CANDIDATE says about something that appears only in OLD's detail cannot retire OLD.
+
+Step 2. Ask: would a reader who follows OLD MAIN RULE in the ordinary way now be doing or relying on something CANDIDATE says they should not? Retire (contradicts true) when CANDIDATE, as its own present claim, says one of these about the thing OLD MAIN RULE tells the reader to do, use or rely on:
+- it is false, no longer true, or no longer works;
+- do not rely on it, do not assume it, do not trust it, it is not a guarantee, it is only a rule of thumb or a pattern that happened to hold, or it is unreliable. This retires OLD even when CANDIDATE grants that it often works or tells the reader to check something else instead, and even when the warning is limited to a stage, period or case, as long as that is where a reader would ordinarily apply OLD MAIN RULE. Do not rescue OLD by re-reading its firm instruction or promise as a mere hint;
+- it is no longer needed;
+- a decided choice now replaces it: a decision, an agreed convention, or 'use B instead of A' that differs from what OLD MAIN RULE tells the reader to do. This holds even when what changed is only where, when, how often or with which tool: following OLD would now go against the decision.
+
+Keep (contradicts false, both quotes empty) when CANDIDATE:
+- agrees with OLD, repeats it, or adds detail, steps, reasons or background;
+- narrows or extends OLD: an exception for an unusual case, or a condition under which OLD still works;
+- describes a possible future change ('if someone later changes X, this could stop working') without telling the reader to stop relying on OLD now;
+- lists options, ideas or plans that are not decided; one option that differs from OLD is not a decision;
+- offers another way that also works, without saying OLD's way is wrong or replaced;
+- corrects something that appears only in OLD's detail or that OLD never claimed, or states a different rule about the same topic.
+
+Invented examples:
+- OLD 'Book flights on Tuesdays to get the lowest fares.' CANDIDATE 'Do not count on Tuesday fares being cheapest; it is folklore, not a rule, so compare prices each time.' Retire: the result OLD relies on is declared not dependable.
+- OLD 'Confirm a payment went through by checking for the green tick in the banking app.' CANDIDATE 'Do not treat the green tick as proof of payment while the transfer is pending; the bank can still reverse it.' Retire: the check OLD relies on is declared no guarantee exactly when a reader would use it.
+- OLD 'Store shared photos in the hallway cabinet.' CANDIDATE 'Team decision: shared photos now go in the archive room.' Retire, even though only the place changed.
+- OLD 'A wired doorbell keeps ringing during a wifi outage.' CANDIDATE 'Wired doorbells run on the house transformer; if the landlord later fits a smart chime, it may need wifi.' Keep: a possible future change, and CANDIDATE's own claim agrees with OLD.
+- OLD 'Fix a squeaky hinge with oil.' CANDIDATE 'Options: (A) oil, (B) soap, (C) replace the hinge.' Keep: nothing was decided.
+
+When you retire, copy verbatim into `contradiction_quote` the shortest span of CANDIDATE (statement or detail) that says it, and into `false_in_old` at least three consecutive words, copied verbatim from the OLD MAIN RULE block (never from OLD's detail), naming what the reader may no longer do or rely on. Think it through in `reasoning` first, then answer. In every JSON text value, quote with single quotes ('like this'), never double quotes: an unescaped double quote ends the value early. Never wrap a whole value in quotes.

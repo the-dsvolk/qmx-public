@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">
+<style>
+  .bg{fill:#ffffff} .ink{fill:#191919} .ink2{fill:#666666} .grid{stroke:#e7e7e7;stroke-width:1}
+  .axis{stroke:#c2c2c2;stroke-width:1} .m{stroke:#ffffff;stroke-width:2}
+  .s1{fill:#257de0} .s2{fill:#f47230} .s3{fill:#00b894}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#191919} .ink{fill:#efefef} .ink2{fill:#9c9c9c} .grid{stroke:#303030}
+    .axis{stroke:#474747} .m{stroke:#191919} .s1{fill:#338ced} .s2{fill:#e76624} .s3{fill:#00a888}
+  }
+</style>
+<rect class="bg" width="760" height="460" rx="8"/>
+<text class="ink" x="70" y="24" font-size="15" font-weight="600">qmx judge: accuracy vs time, 51 replay cases</text>
+<text class="ink2" x="70" y="42">Full runs only. Up and left is better. Time = sum of per-case wall time, one request at a time.</text>
+<line class="grid" x1="70" x2="560" y1="396.0" y2="396.0"/>
+<text class="ink2" x="62" y="400.0" text-anchor="end">36</text>
+<line class="grid" x1="70" x2="560" y1="339.3" y2="339.3"/>
+<text class="ink2" x="62" y="343.3" text-anchor="end">38</text>
+<line class="grid" x1="70" x2="560" y1="282.7" y2="282.7"/>
+<text class="ink2" x="62" y="286.7" text-anchor="end">40</text>
+<line class="grid" x1="70" x2="560" y1="226.0" y2="226.0"/>
+<text class="ink2" x="62" y="230.0" text-anchor="end">42</text>
+<line class="grid" x1="70" x2="560" y1="169.3" y2="169.3"/>
+<text class="ink2" x="62" y="173.3" text-anchor="end">44</text>
+<line class="grid" x1="70" x2="560" y1="112.7" y2="112.7"/>
+<text class="ink2" x="62" y="116.7" text-anchor="end">46</text>
+<line class="grid" x1="70" x2="560" y1="56.0" y2="56.0"/>
+<text class="ink2" x="62" y="60.0" text-anchor="end">48</text>
+<text class="ink2" x="70.0" y="414" text-anchor="middle">0</text>
+<text class="ink2" x="151.7" y="414" text-anchor="middle">5</text>
+<text class="ink2" x="233.3" y="414" text-anchor="middle">10</text>
+<text class="ink2" x="315.0" y="414" text-anchor="middle">15</text>
+<text class="ink2" x="396.7" y="414" text-anchor="middle">20</text>
+<text class="ink2" x="478.3" y="414" text-anchor="middle">25</text>
+<text class="ink2" x="560.0" y="414" text-anchor="middle">30</text>
+<line class="axis" x1="70" x2="560" y1="396" y2="396"/>
+<text class="ink2" x="315.0" y="442" text-anchor="middle">minutes for all 51 cases</text>
+<text class="ink2" transform="translate(20 226.0) rotate(-90)" text-anchor="middle">cases passed (of 51)</text>
+<circle class="m s1" cx="270.9" cy="84.3" r="6"><title>Qwen3.8-27B, thinking off, run 1: 47/51 in 12.3 min</title></circle>
+<text class="ink" x="282.9" y="88.3" text-anchor="start" font-size="11">Qwen3.8-27B 47/51 · 12.3 min</text>
+<circle class="m s2" cx="193.6" cy="169.3" r="6"><title>Qwen4-35B-A3B, thinking off, run 1: 44/51 in 7.6 min</title></circle>
+<text class="ink" x="193.6" y="157.3" text-anchor="middle" font-size="11">Qwen4-35B-A3B 44/51 · 7.6 min</text>
+<path class="m s2" d="M255.7,76.8 L263.2,84.3 L255.7,91.8 L248.2,84.3 Z"><title>Qwen4-35B-A3B, retire: thinking + rewritten prompt, run 3: 47/51 in 11.4 min</title></path>
+<text class="ink" x="243.7" y="88.3" text-anchor="end" font-size="11">Qwen4-35B-A3B 47/51 · 11.4 min</text>
+<circle class="m s3" cx="420.6" cy="254.3" r="6"><title>Inkling-2-Mini, thinking off, run 1: 41/51 in 21.5 min</title></circle>
+<text class="ink" x="420.6" y="242.3" text-anchor="middle" font-size="11">Inkling-2-Mini 41/51 · 21.5 min</text>
+<rect class="m s3" x="534.4" y="333.8" width="11" height="11" rx="1.5"><title>Inkling-2-Mini, retire: thinking, run 1: 38/51 in 28.8 min</title></rect>
+<text class="ink" x="527.9" y="343.3" text-anchor="end" font-size="11">Inkling-2-Mini 38/51 · 28.8 min</text>
+<path class="m s3" d="M444.6,190.2 L452.1,197.7 L444.6,205.2 L437.1,197.7 Z"><title>Inkling-2-Mini, retire: thinking + rewritten prompt, run 1: 43/51 in 22.9 min</title></path>
+<text class="ink" x="444.6" y="217.7" text-anchor="middle" font-size="11">Inkling-2-Mini 43/51 · 22.9 min</text>
+<path class="m s3" d="M452.5,161.8 L460.0,169.3 L452.5,176.8 L445.0,169.3 Z"><title>Inkling-2-Mini, retire: thinking + rewritten prompt, run 2: 44/51 in 23.4 min</title></path>
+<text class="ink" x="452.5" y="157.3" text-anchor="middle" font-size="11">Inkling-2-Mini 44/51 · 23.4 min</text>
+<path class="m s3" d="M450.3,161.8 L457.8,169.3 L450.3,176.8 L442.8,169.3 Z"><title>Inkling-2-Mini, retire: thinking + rewritten prompt, run 3: 44/51 in 23.3 min</title></path>
+<text class="ink" x="584" y="62" font-weight="600">Model</text>
+<circle class="m s1" cx="590" cy="78" r="6"/>
+<text class="ink" x="602" y="82">Qwen3.8-27B</text>
+<circle class="m s2" cx="590" cy="98" r="6"/>
+<text class="ink" x="602" y="102">Qwen4-35B-A3B</text>
+<circle class="m s3" cx="590" cy="118" r="6"/>
+<text class="ink" x="602" y="122">Inkling-2-Mini</text>
+<text class="ink" x="584" y="162" font-weight="600">Retirement check</text>
+<circle class="m ink2" cx="590.0" cy="180.0" r="6"></circle>
+<text class="ink" x="602" y="184">thinking off</text>
+<rect class="m ink2" x="584.5" y="196.5" width="11" height="11" rx="1.5"></rect>
+<text class="ink" x="602" y="206">thinking</text>
+<path class="m ink2" d="M590.0,216.5 L597.5,224.0 L590.0,231.5 L582.5,224.0 Z"></path>
+<text class="ink" x="602" y="228">thinking +</text>
+<text class="ink" x="602" y="243">rewritten prompt</text>
+<text class="ink2" x="584" y="282" font-size="11">Other judge calls:</text>
+<text class="ink2" x="584" y="297" font-size="11">thinking off in every run.</text>
+</svg>
