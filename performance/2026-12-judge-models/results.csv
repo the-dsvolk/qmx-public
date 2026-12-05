@@ -1,0 +1,16 @@
+model,retire_check,run,merge_mode,set1,set2_merge,set2_new,set5_merge,set5_new,set4_keep,set4_retire,passed,cases,time_set1_s,time_set2_s,time_set5_s,time_set4_s,time_total_s,mean_s_per_case,median_s_per_case
+Qwen3.8-27B-NVFP4,off,1,append,15,4,5,6,5,7,5,47,51,288,267,102,81,738,14.5,11.7
+Qwen3.8-27B-NVFP4,think+built-in,1,append,,,,,,7,4,11,12,,,,1232,1232,102.6,101.3
+Qwen3.8-27B-NVFP4,think+built-in,2,append,,,,,,6,3,9,12,,,,1022,1022,85.2,79.2
+Qwen4-35B-A3B-FP8,off,1,append,15,4,5,6,5,6,3,44,51,188,135,77,55,454,8.9,8.3
+Qwen4-35B-A3B-FP8,think+built-in,1,append,,,,,,7,4,11,12,,,,201,201,16.8,16.1
+Qwen4-35B-A3B-FP8,think+built-in,2,append,,,,,,7,2,9,12,,,,203,203,16.9,17.6
+Qwen4-35B-A3B-FP8,think+reliance,1,append,,,,,,7,5,12,12,,,,219,219,18.3,16.2
+Qwen4-35B-A3B-FP8,think+reliance,2,append,,,,,,7,5,12,12,,,,191,191,15.9,16.5
+Qwen4-35B-A3B-FP8,think+reliance,3,append,15,4,5,6,5,7,5,47,51,178,248,74,181,682,13.4,11.0
+Inkling-2-Mini,off,1,not recorded,13,5,5,6,4,6,2,41,51,450,342,319,178,1288,25.3,21.7
+Inkling-2-Mini,off,2,append,15,5,5,,,,,25,27,536,307,,,844,31.2,26.7
+Inkling-2-Mini,think+built-in,1,not recorded,11,6,5,5,2,7,2,38,51,401,276,376,673,1726,33.8,23.9
+Inkling-2-Mini,think+reliance,1,append,15,6,5,5,2,6,4,43,51,396,276,295,409,1376,27.0,22.7
+Inkling-2-Mini,think+reliance,2,append,15,6,5,5,2,6,5,44,51,397,284,295,429,1405,27.5,22.7
+Inkling-2-Mini,think+reliance,3,append,15,6,5,5,2,6,5,44,51,397,276,296,429,1397,27.4,22.8

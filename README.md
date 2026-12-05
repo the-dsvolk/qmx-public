@@ -389,6 +389,9 @@ Because the index is local, **search keeps working when the embedding backend is
 degrades to keyword-only (BM25) results and flags them, rather than failing. See *When the Spark is
 off* in [`QUICKSTART.md`](./QUICKSTART.md).
 
+Measured accuracy and speed, e.g. which local model makes the best judge and when thinking helps:
+[`performance/`](./performance).
+
 ## Development
 
 Python 3.12 + [`uv`](https://docs.astral.sh/uv/). The model backends run on the DGX Spark in prod —
